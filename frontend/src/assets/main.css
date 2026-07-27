@@ -1,0 +1,332 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn-vue/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-sans: 'Inter Variable', sans-serif;
+    --font-heading: var(--font-sans);
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) - 4px);
+    --radius-md: calc(var(--radius) - 2px);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.2 0.02 255);
+  --card: oklch(0.99 0.005 255);
+  --card-foreground: oklch(0.2 0.02 255);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.2 0.02 255);
+  --primary: oklch(0.32 0.11 253);
+  --primary-foreground: oklch(0.985 0.01 255);
+  --secondary: oklch(0.965 0.01 250);
+  --secondary-foreground: oklch(0.28 0.03 255);
+  --muted: oklch(0.975 0.008 255);
+  --muted-foreground: oklch(0.49 0.03 255);
+  --accent: oklch(0.955 0.015 251);
+  --accent-foreground: oklch(0.24 0.03 255);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.915 0.012 255);
+  --input: oklch(0.915 0.012 255);
+  --ring: oklch(0.42 0.09 253);
+  --chart-1: oklch(0.55 0.11 253);
+  --chart-2: oklch(0.46 0.12 251);
+  --chart-3: oklch(0.38 0.11 249);
+  --chart-4: oklch(0.32 0.11 253);
+  --chart-5: oklch(0.26 0.09 253);
+  --radius: 0.45rem;
+  --sidebar: oklch(0.988 0.004 255);
+  --sidebar-foreground: oklch(0.2 0.02 255);
+  --sidebar-primary: oklch(0.32 0.11 253);
+  --sidebar-primary-foreground: oklch(0.985 0.01 255);
+  --sidebar-accent: oklch(0.965 0.01 250);
+  --sidebar-accent-foreground: oklch(0.24 0.03 255);
+  --sidebar-border: oklch(0.915 0.012 255);
+  --sidebar-ring: oklch(0.42 0.09 253);
+}
+
+.dark {
+  --background: oklch(0.155 0.02 255);
+  --foreground: oklch(0.98 0.01 255);
+  --card: oklch(0.2 0.02 255);
+  --card-foreground: oklch(0.98 0.01 255);
+  --popover: oklch(0.2 0.02 255);
+  --popover-foreground: oklch(0.98 0.01 255);
+  --primary: oklch(0.66 0.12 253);
+  --primary-foreground: oklch(0.15 0.02 255);
+  --secondary: oklch(0.24 0.02 255);
+  --secondary-foreground: oklch(0.98 0.01 255);
+  --muted: oklch(0.25 0.015 255);
+  --muted-foreground: oklch(0.74 0.01 255);
+  --accent: oklch(0.25 0.015 255);
+  --accent-foreground: oklch(0.98 0.01 255);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.74 0.01 255);
+  --chart-1: oklch(0.66 0.12 253);
+  --chart-2: oklch(0.56 0.11 251);
+  --chart-3: oklch(0.48 0.1 249);
+  --chart-4: oklch(0.38 0.1 253);
+  --chart-5: oklch(0.28 0.09 253);
+  --sidebar: oklch(0.2 0.02 255);
+  --sidebar-foreground: oklch(0.98 0.01 255);
+  --sidebar-primary: oklch(0.66 0.12 253);
+  --sidebar-primary-foreground: oklch(0.15 0.02 255);
+  --sidebar-accent: oklch(0.25 0.015 255);
+  --sidebar-accent-foreground: oklch(0.98 0.01 255);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.74 0.01 255);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    @apply bg-background text-foreground;
+    @apply font-sans;
+    }
+  #app {
+    min-height: 100vh;
+  }
+  button:not(:disabled), [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .app-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.06);
+  }
+
+  .app-card-muted {
+    border: 1px solid #d8e2ef;
+    border-radius: 8px;
+    background: #f8fafc;
+  }
+
+  .section-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .section-kicker {
+    margin: 0 0 4px;
+    color: #2a5b8f;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .section-title {
+    margin: 0;
+    color: #12253f;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+
+  .muted-text {
+    margin: 0;
+    color: var(--muted-foreground);
+  }
+
+  .app-form {
+    display: grid;
+    gap: 14px;
+  }
+
+  .app-field {
+    display: grid;
+    gap: 7px;
+  }
+
+  .app-label {
+    color: #344054;
+    font-size: 0.88rem;
+    font-weight: 600;
+  }
+
+  .app-control {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 1px solid #d5deeb;
+    border-radius: 8px;
+    background: #fff;
+    color: var(--foreground);
+    font: inherit;
+    transition: border-color 0.16s ease, box-shadow 0.16s ease;
+  }
+
+  .app-control:focus {
+    border-color: #2a5b8f;
+    box-shadow: 0 0 0 3px rgba(42, 91, 143, 0.12);
+    outline: 0;
+  }
+
+  textarea.app-control {
+    min-height: 96px;
+    resize: vertical;
+  }
+
+  .app-button {
+    display: inline-flex;
+    min-height: 40px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.16s ease, color 0.16s ease, opacity 0.16s ease;
+  }
+
+  .app-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.58;
+  }
+
+  .app-button-primary {
+    background: #17355d;
+    color: #fff;
+  }
+
+  .app-button-secondary {
+    background: #edf3fb;
+    color: #17355d;
+  }
+
+  .app-button-danger {
+    background: #fff1f0;
+    color: #b42318;
+  }
+
+  .app-button-ghost {
+    background: transparent;
+    color: #17355d;
+  }
+
+  .app-list {
+    display: grid;
+  }
+
+  .app-list-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 14px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .app-list-row:first-child {
+    border-top: 0;
+    padding-top: 0;
+  }
+
+  .app-list-row strong {
+    display: block;
+    color: #12253f;
+    font-weight: 700;
+  }
+
+  .app-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 30px;
+    border-radius: 999px;
+    padding: 6px 10px;
+    background: #edf3fb;
+    color: #17355d;
+    font-size: 0.82rem;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .app-pill-success {
+    background: #eaf8ef;
+    color: #1f6f43;
+  }
+
+  .app-pill-danger {
+    background: #fff1f0;
+    color: #b42318;
+  }
+
+  .app-pill-muted {
+    background: #f1f5f9;
+    color: #475467;
+  }
+
+  .app-message {
+    padding: 14px;
+    border: 1px dashed #cdd9ea;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.88);
+    color: var(--muted-foreground);
+  }
+
+  .app-message-error {
+    border-color: #f0b4b0;
+    background: #fff4f2;
+    color: #9d2a20;
+  }
+
+  .stat-value {
+    color: #12253f;
+    font-size: 1.7rem;
+    font-weight: 800;
+    letter-spacing: 0;
+  }
+}

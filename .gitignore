@@ -1,0 +1,58 @@
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local AI/agent workspace state
+.codex/
+.agents/
+
+# Dependencies
+node_modules/
+vendor/
+backend/vendor/
+frontend/node_modules/
+
+# Build output
+dist/
+dist-ssr/
+frontend/dist/
+backend/public/build/
+backend/public/hot
+
+# Local databases and generated storage
+*.sqlite
+*.sqlite-*
+backend/database/*.sqlite*
+backend/storage/logs/*.log
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/testing/*
+backend/storage/framework/views/*
+backend/storage/pail/
+backend/storage/*.key
+
+# Caches
+.phpunit.result.cache
+.phpunit.cache/
+*.tsbuildinfo
+.eslintcache
+.vite/
+coverage/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cursor/
+.zed/
+*.swp
+*.swo
+
+# Local auth/config artifacts
+auth.json
+*.local
+*.key
+*.pem
